@@ -3,7 +3,7 @@ This is a basic template repository to copy and build projects off of
 It comes with:
 - An html, css, and javascript file
 - a preconfigured package.json
-- a preconfigured webpack.config.js for production and development
+- preconfigured webpack files for production and development
 
 ## Dependencies
 - css-loader
